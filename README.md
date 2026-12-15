@@ -1,4 +1,4 @@
-<h1 align="center">Olá! Eu sou Otávio Augusto Amaral Silva 👋</h1>
+<h1 align="center">Olá! Eu sou Otávio Augusto👋</h1>
 
 <h3 align="center">Java Backend Developer | Spring Boot | REST APIs</h3>
 
